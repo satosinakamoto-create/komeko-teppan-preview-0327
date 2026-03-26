@@ -1,0 +1,333 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>米粉と鉄板｜目黒区学芸大店</title>
+    <meta
+      name="description"
+      content="店名の公式サイト。おすすめメニュー、営業時間、店舗情報、アクセス、お知らせを掲載しています。"
+    />
+    <script>if(sessionStorage.getItem('splashShown')){document.documentElement.classList.add('splash-done');}</script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="slider.js" defer></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCMw2kqFyGSSBOcKwNo52Xp0PoI2Cezks8&callback=initMap" async defer></script>
+    <script src="map.js"></script>
+<!-- AIzaSyCMw2kqFyGSSBOcKwNo52Xp0PoI2Cezks8 -->
+  </head>
+
+  <body>
+    <!-- ===== スプラッシュスクリーン ===== -->
+    <div id="splash">
+      <div class="splash-logo-wrap">
+        <img src="images/ろご.jpg" alt="米粉と鉄板" />
+      </div>
+    </div>
+
+    <a class="skip-link" href="#main">本文へスキップ</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="site-logo">
+          <a class="brand" href="index.html" aria-label="トップへ">
+            <img class="brand-mark" src="images/logo.jpg" alt="米粉と鉄板" />
+            <span class="brand-name">米粉と鉄板</span>
+          </a>
+        </div>
+
+        <nav class="site-nav" aria-label="グローバルナビゲーション">
+          <a class="nav-link" href="index.html">こだわり</a>
+          <a class="nav-link" href="menu.html">メニュー</a>
+          <a class="nav-link" href="hours.html">営業時間</a>
+          <a class="nav-link" href="info.html" aria-current="page">店舗情報</a>
+          <a class="nav-link" href="news.html">お知らせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <icon class="hero" aria-label="メインビジュアル">
+        <div class="hero-slider" aria-label="料理写真スライドショー">
+          <!-- state (radio) -->
+          <input
+            class="slider-radio"
+            type="radio"
+            name="heroSlider"
+            id="slide-1"
+            checked
+          />
+          <input
+            class="slider-radio"
+            type="radio"
+            name="heroSlider"
+            id="slide-2"
+          />
+          <input
+            class="slider-radio"
+            type="radio"
+            name="heroSlider"
+            id="slide-3"
+          />
+          <input
+            class="slider-radio"
+            type="radio"
+            name="heroSlider"
+            id="slide-4"
+          />
+          <input
+            class="slider-radio"
+            type="radio"
+            name="heroSlider"
+            id="slide-5"
+          />
+
+          <!-- viewport -->
+          <div class="slider-viewport">
+            <div class="slider-track">
+              <figure class="slide slide-1" role="group" aria-label="1 / 5">
+                <span class="slide-label"></span>
+              </figure>
+              <figure class="slide slide-2" role="group" aria-label="2 / 5">
+                <span class="slide-label"></span>
+              </figure>
+              <figure class="slide slide-3" role="group" aria-label="3 / 5">
+                <span class="slide-label"></span>
+              </figure>
+              <figure class="slide slide-4" role="group" aria-label="4 / 5">
+                <span class="slide-label"></span>
+              </figure>
+              <figure class="slide slide-5" role="group" aria-label="5 / 5">
+                <span class="slide-label"></span>
+              </figure>
+            </div>
+          </div>
+          <!-- controls -->
+          <div class="slider-controls" aria-label="スライド操作">
+            <button
+              class="slider-btn"
+              type="button"
+              data-dir="-1"
+              aria-label="前へ"
+            >
+              ‹
+            </button>
+
+            <div class="slider-dots" role="tablist" aria-label="スライド選択">
+              <label
+                class="dot"
+                for="slide-1"
+                role="tab"
+                aria-label="1枚目へ"
+              ></label>
+              <label
+                class="dot"
+                for="slide-2"
+                role="tab"
+                aria-label="2枚目へ"
+              ></label>
+              <label
+                class="dot"
+                for="slide-3"
+                role="tab"
+                aria-label="3枚目へ"
+              ></label>
+              <label
+                class="dot"
+                for="slide-4"
+                role="tab"
+                aria-label="4枚目へ"
+              ></label>
+              <label
+                class="dot"
+                for="slide-5"
+                role="tab"
+                aria-label="5枚目へ"
+              ></label>
+            </div>
+
+            <button
+              class="slider-btn"
+              type="button"
+              data-dir="1"
+              aria-label="次へ"
+            >
+              ›
+            </button>
+          </div>
+        </div>
+
+
+      </icon>
+
+      <!-- MENU -->
+      <icon class="icon" aria-labelledby="menu-title">
+        <div class="container">
+          <header class=".ico-head">
+            <h2 id="menu-title" class=".ico-title">おすすめメニュー</h2>
+            <p class=".ico-lead">まずは人気の3品。写真はあとで差し替え。</p>
+          </header>
+
+          <div class="menu-grid">
+            <article class="osusume-menu-card">
+              <div class="media media--food">
+                <img
+                  src="images/menu-takoyaki.JPG"
+                  alt="看板メニュー：〇〇（料理名）"
+                  class="menu-img"
+                />
+              </div>
+              <div class="menu-body">
+                <h3 class="menu-name">絶品米粉のたこ焼き</h3>
+                <p class="menu-desc">外はカリッと中はトロトロ</p>
+                <p class="menu-price">¥980</p>
+              </div>
+            </article>
+
+            <article class="osusume-menu-card">
+              <div class="media media--food">
+                <img
+                  src="images/menu-karaage.JPG"
+                  alt="看板メニュー：からあげ（料理名）"
+                />
+              </div>
+              <div class="menu-body">
+                <h3 class="menu-name">おすすめB</h3>
+                <p class="menu-desc">
+                  “初めての人はこれ”のポジションを明確に。
+                </p>
+                <p class="menu-price">¥1,280</p>
+              </div>
+            </article>
+
+            <article class="osusume-menu-card">
+              <div class="media media--food">
+                <img
+                  src="images/menu-okonomiyaki.jpg"
+                  alt="看板メニュー：お好み焼き（料理名）"
+                />
+              </div>
+              <div class="menu-body">
+                <h3 class="menu-name">おすすめC</h3>
+                <p class="menu-desc">
+                  味の方向性（辛い/濃い/あっさり等）を書くと強い。
+                </p>
+                <p class="menu-price">¥880</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="ico-cta">
+            <a class="btn btn-primary" href="menu.html">メニュー一覧へ</a>
+          </div>
+        </div>
+      </icon>
+
+      <!-- INFO -->
+
+        <div class="container">
+          <header class=".ico-head">
+            <h2 id="info-title" class=".ico-title">店舗情報</h2>
+            <p class="section-lead">
+              迷わない・見落とさないために、必要情報を整理して掲載。
+            </p>
+          </header>
+
+          <div class="info-box">
+            <dl class="info-list">
+              <div class="info-item">
+                <dt>住所</dt>
+                <dd>〒152-0004 東京都目黒区鷹番2丁目21-19 学大横丁</dd>
+              </div>
+              <div class="info-item">
+                <dt>営業時間</dt>
+                <dd>平日 18:00-26:00 / 土曜 15:00-26:00 / 日祝 15:00-22:00</dd>
+              </div>
+              <div class="info-item">
+                <dt>定休日</dt>
+                <dd>月曜日</dd>
+              </div>
+              <div class="info-item">
+                <dt>支払い</dt>
+                <dd>現金 / クレジット / 電子マネー（仮）</dd>
+              </div>
+            </dl>
+
+            <div class="info-actions">
+              <a class="btn btn-ghost" href="hours.html">営業時間ページ</a>
+              <a class="btn btn-ghost" href="info.html">店舗情報ページ</a>
+            </div>
+          </div>
+        </div>
+      </.ico>
+
+      <!-- ACCESS -->
+      <section id="access" class="section" aria-labelledby="access-title">
+        <div class="container">
+          <header class="section-head">
+            <h2 id="access-title" class="section-title">アクセス</h2>
+            <p class="section-lead">
+              最寄り駅からのルートを短文で。初来店の不安を減らす。
+            </p>
+          </header>
+
+          <div class="access-grid">
+            <div class="map-box">
+
+
+<!-- 地図を表示するエリア -->
+<div id="map" style="width: 100%; height: 450px; border-radius: 8px;"></div>
+
+              <span class="map-label">MAP</span>
+            </div>
+
+            <div class="access-text">
+              <h3 class="sub-title">最寄り駅から</h3>
+              <ul class="bullets">
+                <li>東急東横線「学芸大学駅」徒歩5分（目印：〇〇の向かい）</li>
+                <li>駐車場：近隣コインPあり（提携なし）</li>
+                <li>混雑時間：平日19時前後／土日12時前後</li>
+              </ul>
+
+              <div class="section-cta left">
+                <a
+                  class="btn btn--primary"
+                  href="tel:+81-90-1234-5678"
+                  onclick="console.log('tap_call')"
+                  >電話する</a
+                >
+                <p>0120-000-0000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year">2026</span> 店名. All Rights Reserved.</small>
+        <div class="footer-links">
+          <a href="news.html">お知らせ</a>
+          <a href="info.html">店舗情報</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const splash = document.getElementById('splash');
+      if (sessionStorage.getItem('splashShown')) {
+        splash.remove();
+      } else {
+        sessionStorage.setItem('splashShown', '1');
+        splash.addEventListener('animationend', function(e) {
+          if (e.animationName === 'splashFadeOut') this.remove();
+        });
+      }
+    </script>
+
+</body>
+</html>
+  </body>
+</html>
